@@ -10,4 +10,4 @@ RUN ./mvnw clean package -DskipTests
 
 EXPOSE 8082
 
-CMD ["java","-jar","target/portal-0.0.1-SNAPSHOT.jar"]
+ENTRYPOINT ["java","-jar","target/portal-0.0.1-SNAPSHOT.jar"]
