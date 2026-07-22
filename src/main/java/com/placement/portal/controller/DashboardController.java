@@ -12,7 +12,12 @@ import com.placement.portal.dto.StudentResponseDTO;
 import com.placement.portal.service.StudentService;
 @RestController
 @RequestMapping("/api/dashboard")
-@CrossOrigin(origins = "http://localhost:3000")
+@CrossOrigin(
+    origins = {
+        "http://localhost:3000",
+        "https://campus-placement-frontend-2ho0.onrender.com"
+    }
+)
 public class DashboardController {
 
     private final DashboardService dashboardService;
